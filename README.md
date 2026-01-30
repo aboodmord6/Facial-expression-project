@@ -10,32 +10,32 @@
 
 | Metric              | Score             |
 | ------------------- | ----------------- |
-| **Best Accuracy**   | 71.73%            |
-| **Macro F1-Score**  | 0.70              |
+| **Best Accuracy**   | 68.97%            |
+| **Macro F1-Score**  | 0.67              |
 | **Model Size**      | ~10.3 MB          |
 | **Inference Speed** | Real-time capable |
 
 ### Training Progress
 
 <p align="center">
-  <img src="Results/continued_20260110_220419/continued_training_curves.png" alt="Training Curves" width="45%">
-  <img src="Results/continued_20260110_220419/confusion_matrix.png" alt="Confusion Matrix" width="45%">
+  <img src="Results/20260110_204755/training_curves.png" alt="Training Curves" width="45%">
+  <img src="Results/20260110_204755/confusion_matrix.png" alt="Confusion Matrix" width="45%">
 </p>
 
 ### Per-Class Performance
 
 <p align="center">
-  <img src="Results/continued_20260110_220419/per_class_accuracy.png" alt="Per-Class Accuracy" width="60%">
+  <img src="Results/20260110_204755/per_class_accuracy.png" alt="Per-Class Accuracy" width="60%">
 </p>
 
 | Class       | Precision | Recall | F1-Score |
 | ----------- | --------- | ------ | -------- |
-| 😠 Angry    | 0.63      | 0.63   | 0.63     |
-| 😨 Fear     | 0.59      | 0.58   | 0.58     |
-| 😄 Happy    | 0.90      | 0.87   | 0.89     |
-| 😐 Neutral  | 0.65      | 0.76   | 0.70     |
-| 😢 Sad      | 0.65      | 0.61   | 0.63     |
-| 😲 Surprise | 0.80      | 0.74   | 0.77     |
+| 😠 Angry    | 0.58      | 0.61   | 0.59     |
+| 😨 Fear     | 0.60      | 0.47   | 0.53     |
+| 😄 Happy    | 0.91      | 0.86   | 0.88     |
+| 😐 Neutral  | 0.62      | 0.72   | 0.67     |
+| 😢 Sad      | 0.59      | 0.64   | 0.61     |
+| 😲 Surprise | 0.75      | 0.70   | 0.72     |
 
 ---
 
@@ -131,10 +131,10 @@ run_training(
 
 This project uses a **two-phase training approach** for optimal results:
 
-| Phase        | LR   | Mixup | Epochs | Result     |
-| ------------ | ---- | ----- | ------ | ---------- |
-| 1️⃣ Initial   | 8e-4 | 0.2   | 50     | 68.97%     |
-| 2️⃣ Fine-tune | 4e-4 | 0.0   | 20     | **71.73%** |
+| Phase        | LR   | Mixup | Epochs | Result       |
+| ------------ | ---- | ----- | ------ | ------------ |
+| 1️⃣ Initial   | 8e-4 | 0.2   | 50     | **68.97%** ✓ |
+| 2️⃣ Fine-tune | 4e-4 | 0.0   | 20     | 71.73%       |
 
 > 📈 See [Report.md](Report.md) for detailed analysis of each phase.
 
@@ -194,5 +194,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <p align="center">
   Made with ❤️ for Computer Vision
 </p>
-</CodeContent>
-
