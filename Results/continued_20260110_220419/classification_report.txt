@@ -1,0 +1,20 @@
+Classification Report (Continued Training)
+==================================================
+Original checkpoint: C:\Users\diaazein\Desktop\CV_project\PhaseII\Results\20260110_204755\best_convcut_model.pth
+Additional epochs: 20
+
+              precision    recall  f1-score   support
+
+       angry       0.63      0.63      0.63      1524
+        fear       0.58      0.58      0.58      1618
+       happy       0.91      0.87      0.89      3068
+     neutral       0.65      0.76      0.70      2195
+         sad       0.65      0.61      0.63      2255
+    surprise       0.80      0.74      0.77      1456
+
+    accuracy                           0.72     12116
+   macro avg       0.70      0.70      0.70     12116
+weighted avg       0.72      0.72      0.72     12116
+
+
+Best Validation Accuracy: 71.73%
